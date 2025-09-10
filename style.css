@@ -1,0 +1,155 @@
+ body {
+      font-family: Arial, sans-serif;
+      background-color: lightblue;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+      gap: 30px;
+    }
+    .main-container {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+    .contact-form, .todo-container {
+      background: white;
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+      width: 300px;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: darkblue;
+      text-decoration: underline;
+    }
+    .contact-form label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+      color:darkblue;
+    }
+    .contact-form input, 
+    .contact-form select, 
+    .contact-form textarea {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    .contact-form button, .todo-container button {
+      width: 100%;
+      padding: 10px;
+      background: darkcyan;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+      border:1px solid black
+    }
+    .contact-form button:hover, .todo-container button:hover {
+      background: cornflowerblue;
+      color:black;
+    }
+    .error {
+      color: red;
+      font-size: 12px;
+      margin-top: -10px;
+      margin-bottom: 10px;
+    }
+
+    .todo-container input {
+      width: 70%;
+      padding: 8px;
+      margin-right: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      background: #f0f0f0;
+      margin: 5px 0;
+      padding: 8px;
+      border-radius: 5px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    ul li.completed {
+      text-decoration: line-through;
+      color: gray;
+    }
+    .delete-btn {
+      background: red;
+      border: none;
+      color: white;
+      padding: 4px 8px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .flex-example {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+      width: 80%;
+    }
+    .flex-container {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      background: #ddd;
+      padding: 10px;
+    }
+    .flex-item {
+      background: darkcyan;
+      color: white;
+      padding: 20px;
+      border-radius: 5px;
+      text-align: center;
+      flex: 1;
+      margin: 5px;
+      border:1px solid black;
+    }
+
+    .grid-example {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+      width: 80%;
+    }
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      background: #ddd;
+      padding: 10px;
+    }
+    .grid-item1{
+        grid-column-start:1;
+        grid-column-end:3;
+        background:darkcyan;
+        color:white;
+        padding:20px;
+        text-align:center;
+        border-radius:5px;
+        border:1px solid black;
+    }
+    .grid-item {
+      background: darkcyan;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      border-radius: 5px;
+      border:1px solid black;
+    }
